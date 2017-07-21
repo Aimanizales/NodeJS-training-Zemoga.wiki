@@ -1,5 +1,6 @@
 # zTraining (NodeJS)
-[ZEM-NodeJS training](https://bitbucket.org/zemoga/zem-nodejs-training/wiki/Home) | [Github NodeJS](https://github.com/nodejs/node)
+
+Apuntes al curso de NodeJS creado por [gmoralesc](https://github.com/gmoralesc)
 
 ## 0. JavaScript
 - **Es el lenguaje nativo de Node**.
