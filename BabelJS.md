@@ -1,4 +1,4 @@
-## BabelJS, NodeJS y ES2015
+## NodeJS y ES2015
 
 NodeJS no puede estar al día con cada nuevo set de adiciones a JavaScript, lo que llevó a que se crearan herramientas como Babel que permiten convertir el código de una versión nueva a versiones anteriores que soporte Node o el navegador (transpilación). Este proceso sucede justo antes de correr la aplicación (Building).
 
@@ -17,4 +17,5 @@ Leer:
 - [https://en.wikipedia.org/wiki/Comparison_of_layout_engines_(ECMAScript)](https://en.wikipedia.org/wiki/Comparison_of_layout_engines_(ECMAScript))
 - [https://nodejs.org/en/docs/es6/](https://nodejs.org/en/docs/es6/)
 
-#### Babel:  Permite convertir el código de una versión nueva a versiones anteriores que soporte NodeJS o el navegador (transpilación). Este proceso sucede justo antes de correr la aplicación (Building).
+#### Babel: 
+Permite convertir el código de una versión nueva a versiones anteriores que soporte NodeJS o el navegador (transpilación). Este proceso sucede justo antes de correr la aplicación (Building).
